@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>WM Keyboard — Settings</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="dev" id="dev">
+  <div class="scr" id="scr">
+    <header class="top hm" id="top">
+      <button class="ib" id="back" aria-label="Back"></button>
+      <div class="slot"></div>
+      <div id="tt"></div>
+      <input id="q" placeholder="Search settings" autocomplete="off">
+      <div class="sp"></div>
+      <div id="gi"></div>
+      <button class="ib" id="sbtn" aria-label="Search"></button>
+    </header>
+    <div id="hero">
+      <div id="badge"><svg viewBox="0 0 64 64" fill="none"><rect width="64" height="64" rx="18" fill="#232547"/><rect x="21" y="13" width="22" height="12" rx="4" fill="#d9dcff"/><path d="M29 25L32 28.5L35 25H29Z" fill="#d9dcff"/><text x="32" y="21.5" text-anchor="middle" fill="#1c1e3d" font-size="9.5" font-weight="800" font-family="sans-serif" letter-spacing="-0.4">wm</text><rect x="16" y="31" width="32" height="18" rx="4" fill="#7c82d8"/><g fill="#1c1e3d"><rect x="19.5" y="34.5" width="3.5" height="3" rx=".8"/><rect x="24.8" y="34.5" width="3.5" height="3" rx=".8"/><rect x="30.2" y="34.5" width="3.5" height="3" rx=".8"/><rect x="35.6" y="34.5" width="3.5" height="3" rx=".8"/><rect x="41" y="34.5" width="3.5" height="3" rx=".8"/><rect x="22" y="41.5" width="20" height="3.2" rx="1.6"/></g></svg></div>
+      <h1 id="htitle">WM Keyboard</h1>
+      <p id="hstat"></p>
+    </div>
+    <main id="pages"></main>
+    <div class="menu" id="menu"></div><input type="file" id="ifile" accept="image/*" hidden>
+    <div id="bl" hidden><div class="bin" id="b1"></div><div class="bin" id="b2"></div><div class="bin" id="b3"></div><div class="bin" id="b4"></div><div id="shr"></div></div><div class="rm" id="rm"></div>
+    <div class="pnl" id="pnl"><div class="ph2"><span class="bsp" id="bsp" hidden></span><span class="tile" id="pi"></span><h2 id="pt"></h2><div class="pbt" id="pbt"></div></div>
+      <div class="pbd" id="pbd"></div></div>
+    <button class="fab" id="fab" aria-label="Keyboard"></button>
+    <div class="menu um" id="um"></div><div class="menu rec" id="rec"></div><div class="kb" id="kb"></div>
+    <div class="dlg" id="dlg"><div class="box"><h3 id="dt"></h3><p id="dp"></p><div class="act"><button id="dn">Cancel</button><button id="dy"></button></div></div></div><div id="toast"></div>
+  </div>
+  <div id="splash"></div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
